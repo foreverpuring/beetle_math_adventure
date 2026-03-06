@@ -1,0 +1,114 @@
+{
+  "@@locale": "ko",
+  "appTitle": "장수풍뎅이 산수 모험",
+  "titleBeetle": "장수풍뎅이",
+  "titleMathAdventure": "산수 모험",
+  "startGame": "게임 시작",
+  "worldTravelGallery": "세계 여행 갤러리",
+  "howToPlay": "게임 방법",
+  "howToPlayShort": "터치로 점프 · 과일→문제 · 모아서 진화!",
+  "howToPlayLong": "터치로 점프 · 과일을 먹으면 산수 문제\n정답 +과일 · 오답 -과일 · 모아서 진화!",
+  "evolutionStages": "진화 단계",
+  "evolutionBaby": "애벌레",
+  "evolutionYoung": "어린 풍뎅이",
+  "evolutionAdult": "장수풍뎅이",
+  "evolutionGolden": "황금 풍뎅이",
+  "evolutionLegendary": "전설의 풍뎅이",
+  "evolutionBabyShort": "애벌레",
+  "evolutionYoungShort": "어린이",
+  "evolutionAdultShort": "성체",
+  "evolutionGoldenShort": "황금",
+  "evolutionLegendaryShort": "전설",
+  "helloIAmBabyLarva": "안녕! 나는 아기 애벌레야!",
+  "whatIsYourName": "너의 이름이 뭐야?",
+  "enterYourName": "이름을 입력해줘!",
+  "niceToMeetYou": "만나서 반가워!",
+  "welcomePlayer": "{name}, 만나서 반가워!",
+  "@welcomePlayer": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "letsGoOnAdventure": "우리 함께 여행을 떠나자!",
+  "solveMathToGrow": "산수 문제를 풀면 내가 자랄 수 있어!",
+  "startAdventure": "모험 시작!",
+  "fartSound": "뿡!",
+  "nextEvolutionCount": "다음 진화까지 {count}개",
+  "@nextEvolutionCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "maxEvolution": "최고 진화!",
+  "correct": "정답! 🎉",
+  "wrong": "틀렸어요 😢",
+  "paused": "일시정지",
+  "continueGame": "계속하기",
+  "goHome": "홈으로",
+  "galleryTitle": "🌍 세계 여행 갤러리",
+  "collectedPhotos": "수집한 사진: {collected} / {total}",
+  "@collectedPhotos": {
+    "placeholders": {
+      "collected": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "collectedPieces": "퍼즐 조각: {collected} / {total}",
+  "@collectedPieces": {
+    "placeholders": {
+      "collected": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "complete": "완성!",
+  "lockedPhotoHint": "전설의 풍뎅이가 되어\n여행을 떠나보세요!",
+  "thankYouPlayer": "{name}, 나랑 함께 해줘서 고마워!",
+  "@thankYouPlayer": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "thankYou": "나랑 함께 해줘서 고마워!",
+  "newPhotoAcquired": "🎉 새로운 사진을 획득했어요! 🎉",
+  "bonusPhoto": "🎁 보너스 사진! 🎁",
+  "newPuzzlePieceAcquired": "🧩 새로운 퍼즐 조각! 🧩",
+  "allPuzzlesComplete": "🎉 모든 퍼즐 완성! 🎉",
+  "puzzlePieceProgress": "{collected} / {total} 조각",
+  "@puzzlePieceProgress": {
+    "placeholders": {
+      "collected": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "puzzleComplete": "🎊 퍼즐 완성! 🎊",
+  "goBackHome": "홈으로 돌아가기",
+  "remainingTime": "남은 시간",
+  "photoParisLocation": "파리, 프랑스",
+  "photoParisDescription": "에펠탑 앞에서",
+  "photoTokyoLocation": "도쿄, 일본",
+  "photoTokyoDescription": "벚꽃 아래에서",
+  "photoNewyorkLocation": "뉴욕, 미국",
+  "photoNewyorkDescription": "자유의 여신상과 함께",
+  "photoSydneyLocation": "시드니, 호주",
+  "photoSydneyDescription": "오페라 하우스에서",
+  "photoRomeLocation": "로마, 이탈리아",
+  "photoRomeDescription": "콜로세움 앞에서",
+  "photoCairoLocation": "카이로, 이집트",
+  "photoCairoDescription": "피라미드와 함께",
+  "photoRioLocation": "리우, 브라질",
+  "photoRioDescription": "예수상 앞에서",
+  "photoLondonLocation": "런던, 영국",
+  "photoLondonDescription": "빅벤과 함께",
+  "settings": "설정",
+  "parentVerification": "학부모 인증",
+  "parentVerificationHint": "아래 문제를 풀어주세요",
+  "solveToAccess": "설정에 접근하려면 문제를 풀어주세요",
+  "verificationFailed": "정답이 아닙니다",
+  "requiredFruits": "먹는 과일 수",
+  "fruitsForEnding": "엔딩 과일 수",
+  "save": "저장",
+  "resetToDefaults": "기본값으로 초기화",
+  "settingsSaved": "설정이 저장되었습니다",
+  "settingsReset": "설정이 초기화되었습니다",
+  "stage": "단계"
+}

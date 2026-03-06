@@ -1,0 +1,8 @@
+{
+  "active": true,
+  "started_at": "2026-02-22T15:52:24.100Z",
+  "original_prompt": "2단계 Your team has no devices from which to generate a provisioning profile. Connect a device to use or manually add device IDs in Certificates, Identifiers & Profiles. https://developer.apple.com/account/  라고 오류가 나와 ",
+  "session_id": "ses_37b7245d2ffeff8mVH70GKR2fs",
+  "reinforcement_count": 0,
+  "last_checked_at": "2026-02-22T15:52:24.101Z"
+}
